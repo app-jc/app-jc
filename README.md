@@ -1,10 +1,4 @@
-# Daniel
-
-## Mobile Apps Developer | Flutter Engineer
-
-I enjoy building mobile apps and bringing ideas to life with thoughtful, reliable code.
-
-### Tech Stack
+Hi, It's a good day.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
